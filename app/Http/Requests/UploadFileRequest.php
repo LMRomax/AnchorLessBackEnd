@@ -3,10 +3,10 @@
 namespace App\Http\Requests;
 
 use App\Enums\FileCategory;
-use Illuminate\Foundation\Http\FormRequest;
+use App\Http\Requests\ApiRequest;
 use Illuminate\Validation\Rules\Enum;
 
-class UploadFileRequest extends FormRequest
+class UploadFileRequest extends ApiRequest
 {
     /**
      * Determine if the user is authorized to make this request.
